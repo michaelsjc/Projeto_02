@@ -1,0 +1,15 @@
+//   Variavel = valor do post ( ?? "" ) caso o post nao existir, indicar um valor padrão quando usado echo
+// ?? = if ternario simplificado  
+$nome = $_POST["nome"] ?? "";
+// Mesmo codigo de cima
+// isset = verifica se um objeto existe
+// ? = resposta verdadeira se o objeto existe
+// : = resposta falsa, objeto nao existe
+$nome = isset($_POST["nome"]) ? $_POST["nome"] : "";
+if (isset($_POST["nome"])) {
+    $nome ="Olá " . $_POST["nome"];
+}
+ else {
+    $nome = "";
+}
+ echo($nome)
